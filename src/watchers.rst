@@ -19,8 +19,8 @@ Window watchers
 Watches the active window, its title, and application name.
 
 - :gh-aw:`aw-watcher-window` - The official window watcher for Windows, macOS, and Linux (X11 only).
-- :gh-aw:`aw-watcher-window-wayland` - A window watcher for Wayland, by :gh-user:`johan-bjareholt`.
-- :gh:`2e3s/awatcher` - A compiled watcher for X11 and Wayland to replace default window and AFK watchers, by :gh-user:`2e3s`.
+- :gh-aw:`aw-watcher-window-wayland` - A window and AFK watcher for Wayland compositors such as Sway, phosh and niri (not GNOME or KDE), by :gh-user:`johan-bjareholt`.
+- :gh:`2e3s/awatcher` - A compiled watcher for X11 and Wayland to replace default window and AFK watchers, by :gh-user:`2e3s`. Part of ActivityWatch for Linux since ``v0.14.2``, where it starts by itself on Wayland.
 - :gh:`bobvanderlinden/aw-watcher-window-hyprland` - A window watcher for Hyprland, by :gh-user:`bobvanderlinden`.
 
 Browser watchers
@@ -47,7 +47,7 @@ We maintain the watchers for Vim and VS Code. The others are made and maintained
 - :gh:`pytlus93/aw-watcher-netbeans` - NetBeans 18, by :gh-user:`pytlus93`.
 - :gh:`pytlus93/aw-watcher-notepadpp` - Notepad++ plugin for Windows, by :gh-user:`pytlus93`.
 - :gh:`pytlus93/aw-watcher-plsql-developer` - PL/SQL Developer plugin for Windows, by :gh-user:`pytlus93`.
-- :gh:`GrimmTheShrimp/aw-watcher-obsidian` - Obsidian.md extension, in Obsidian's community plugins, by :gh-user:`GrimmTheShrimp`. Last updated in 2023.
+- :gh:`GrimmTheShrimp/aw-watcher-obsidian` - Obsidian plugin, listed as "ActivityWatch" in Obsidian's community plugins, by :gh-user:`GrimmTheShrimp`. Last updated in 2023.
 - :gh:`lowitea/aw-watcher.nvim` - neovim extension, by :gh-user:`lowitea`.
 - :gh:`sachk/aw-watcher-zed` - Zed extension, by :gh-user:`sachk`.
 
@@ -83,7 +83,6 @@ Other watchers to collect all kinds of data.
 - :gh:`0xbrayo/aw-watcher-ps` - Tracks time spent per game on PS5/PS4 by polling your own PlayStation Network presence, by :gh-user:`0xbrayo`.
 - :gh:`RTnhN/aw-watcher-toggl` - A Watcher to import time entries from Toggl.
 - :gh:`sameersismail/aw-watcher-netstatus` - Boolean online/offline monitoring.  Simple and mature project.
-- :gh:`0xbrayo/aw-watcher-network-rs` - Network status watcher.  More feature-rich than aw-watcher-netstatus, includes things like WiFi SSID.
 - :gh:`RTnhN/aw-watcher-buttons` - (WIP) A watcher for tracking external hardware buttons based on an Arduino used for working state.
 - :gh:`0xbrayo/aw-watcher-network-rs` - A watcher for tracking network activity and wifi SSIDs, connected and broadcasting by :gh-user:`0xbrayo`
 - :gh:`tobixen/aw-watcher-lid` - Watches the laptop's lid status, suspend status and power-off status.
@@ -91,6 +90,7 @@ Other watchers to collect all kinds of data.
 - :gh:`pytlus93/aw-watcher-teams` - Infers Microsoft Teams call intervals from window controls on Windows; does not measure attention or verify attendance, by :gh-user:`pytlus93`.
 - :gh:`pytlus93/aw-watcher-vpn` - Tracks VPN network context on Windows using configurable customer profiles, by :gh-user:`pytlus93`.
 - :gh:`gptme/gptme-contrib` - ``aw-watcher-agent`` (``pipx install aw-watcher-agent``): logs AI coding assistant sessions (gptme, Claude Code, Codex) to your local aw-server so agent work shows up in the Timeline instead of looking like idle time. Alpha; source under ``packages/aw-watcher-agent``, by :gh-user:`TimeToBuildBob`.
+- :gh:`TH3JU1C3/aw-claude-tab-title` - Adds ``[Chat]`` or ``[Code]`` to the Claude desktop app's window title on Windows, so that aw-watcher-window can tell them apart. Not a watcher itself (creates no bucket), by :gh-user:`TH3JU1C3`.
 
 Importers
 ---------
